@@ -1,0 +1,6 @@
+{
+  "appId": "com.horizonvale.game",
+  "appName": "Horizon Vale",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
